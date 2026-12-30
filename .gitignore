@@ -9,3 +9,10 @@
 /Script/*
 !/Script/CapNhat.ps1
 !/Script/UngDung.ps1
+!/Game/
+/Game/*
+!/Game/README.md
+!/Game/1_Export_Template.bat
+!/Game/1_Export_Template.ps1
+!/Game/2_Deploy_To_PC.bat
+!/Game/2_Deploy_To_PC.ps1

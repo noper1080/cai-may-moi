@@ -61,6 +61,17 @@ Tên file phải giữ như lúc tải về. Script tự kiểm tra mã SHA256, 
 - Ổ C cần trống ít nhất **30 GB** (máy 23H2: **70 GB**).
 - Máy 23H2 phải nâng lên 25H2 trước nên lâu hơn nhiều, có thể hơn 2 giờ. Dữ liệu và ứng dụng được giữ lại, nhưng máy có dữ liệu quan trọng vẫn nên sao lưu trước.
 
+## Cài Valorant và Liên Minh Huyền Thoại (ổ di động riêng)
+
+Thư mục [`Game`](Game/README.md) chứa script chép sẵn hai game từ ổ di động sang máy, không phải tải lại khoảng 70 GB trên từng máy. Game để ở **ổ riêng**, không chung với ổ cập nhật Windows.
+
+1. **Chờ máy hiện "MÁY ĐÃ XONG"** ở file 1 rồi mới chép game. Máy tự khởi động lại giữa chừng sẽ cắt ngang việc chép.
+2. Cắm ổ Game, chạy `2_Deploy_To_PC.bat`, bấm `Enter` ở các câu hỏi để dùng `C:\Riot Games`. Nếu muốn đổi chỗ thì nhập một thư mục riêng như `D:\Riot Games`, **không nhập thẳng `D:\`**.
+3. Lúc chép màn hình đứng yên là bình thường, đừng rút ổ.
+4. Nối mạng, mở Riot Client để cài Vanguard, rồi khởi động lại máy. Valorant cần bật TPM 2.0 và Secure Boot trong BIOS.
+
+GitHub chỉ có script, **không có file game**. Cách nhanh nhất là chép nguyên thư mục từ ổ Game của công ty. Muốn tự chuẩn bị ổ mới thì xem [hướng dẫn trong thư mục Game](Game/README.md). `1_Export_Template` chỉ xuất Riot Client và metadata, còn hai thư mục `VALORANT` và `League of Legends` phải tự chép từ máy mẫu vào cạnh script.
+
 ## Đọc bảng kết quả
 
 | Kết quả | Ý nghĩa |
