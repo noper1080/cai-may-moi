@@ -1,0 +1,11 @@
+# Chỉ đưa lên script và hướng dẫn. Bộ cài (nhiều GB) và Log (có serial máy) KHÔNG đưa lên.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/1 - Cap nhat Windows.bat
+!/2 - Cai ung dung.bat
+!/Script/
+/Script/*
+!/Script/CapNhat.ps1
+!/Script/UngDung.ps1
